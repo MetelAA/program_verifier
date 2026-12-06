@@ -1,0 +1,90 @@
+
+# ==============================
+# CMake
+# ==============================
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+_install/
+
+# ==============================
+# CLion / IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+.history/
+
+# ==============================
+# Visual Studio
+# ==============================
+.vs/
+.vscode/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+Debug/
+Release/
+x64/
+x86/
+
+# ==============================
+# Compiled files
+# ==============================
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.pdb
+*.ilk
+*.pch
+*.gch
+*.class
+
+# ==============================
+# Debug / profiling
+# ==============================
+core
+core.*
+*.stackdump
+*.prof
+*.gcda
+*.gcno
+*.gcov
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
