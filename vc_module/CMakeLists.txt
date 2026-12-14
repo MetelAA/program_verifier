@@ -1,0 +1,10 @@
+add_library(vfy_vc src/verification/vc_generator.cpp)
+target_include_directories(vfy_vc PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(vfy_vc PUBLIC vfy_semantic)
+target_compile_features(vfy_vc PUBLIC cxx_std_20)
+
+if(BUILD_TESTING)
+    add_executable(vfy_vc_tests tests/test_vc_generator.cpp)
+    target_link_libraries(vfy_vc_tests PRIVATE vfy_vc)
+    add_test(NAME vfy_vc_tests COMMAND vfy_vc_tests)
+endif()
